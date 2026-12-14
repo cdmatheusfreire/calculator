@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="calculator">
+    <div id="display" class="display">0</div>
+
+    <div class="buttons">
+      <button type="button" id="clear" class="btn btn-clear span-3">Clear</button>
+      <button type="button" class="btn btn-operator" data-operator="/">/</button>
+
+      <button type="button" class="btn btn-digit" data-digit="7">7</button>
+      <button type="button" class="btn btn-digit" data-digit="8">8</button>
+      <button type="button" class="btn btn-digit" data-digit="9">9</button>
+      <button type="button" class="btn btn-operator" data-operator="*">*</button>
+
+      <button type="button" class="btn btn-digit" data-digit="4">4</button>
+      <button type="button" class="btn btn-digit" data-digit="5">5</button>
+      <button type="button" class="btn btn-digit" data-digit="6">6</button>
+      <button type="button" class="btn btn-operator" data-operator="-">-</button>
+
+      <button type="button" class="btn btn-digit" data-digit="1">1</button>
+      <button type="button" class="btn btn-digit" data-digit="2">2</button>
+      <button type="button" class="btn btn-digit" data-digit="3">3</button>
+      <button type="button" class="btn btn-operator" data-operator="+">+</button>
+
+      <button type="button" class="btn btn-digit span-2" data-digit="0">0</button>
+      <button type="button" id="decimal" class="btn btn-decimal">.</button>
+      <button type="button" id="equals" class="btn btn-equals">=</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
